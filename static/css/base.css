@@ -1,0 +1,56 @@
+/* --- Newspaper Background --- */
+body {
+    background: 
+        linear-gradient(rgba(245,245,245,0.95), rgba(245,245,245,0.95)),
+        url("https://t3.ftcdn.net/jpg/00/45/81/10/360_F_45811028_gYeeHYNlWubiaBfaOjD5BzbUBm6sNrfu.jpg");
+    background-size: cover;
+}
+
+/* --- Container Enhancement --- */
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(4px);
+    border: 1px solid #e0e0e0;
+}
+
+/* --- Headings: Newspaper Feel --- */
+h1 {
+    font-family: "Georgia", "Times New Roman", serif;
+    letter-spacing: 1px;
+}
+
+h2, h3 {
+    font-family: "Georgia", serif;
+}
+
+/* --- Buttons Slight Upgrade --- */
+button, .home-buttons a {
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button:hover, .home-buttons a:hover {
+    transform: translateY(-1px);
+}
+
+/* --- Navbar (for admin panel) --- */
+nav {
+    background: #111;
+    border-bottom: 2px solid #ccc;
+}
+
+/* --- Card Sections (Dashboard boxes) --- */
+.dashboard-card {
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+    padding: 20px;
+}
+
+/* --- Subtle Divider --- */
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}

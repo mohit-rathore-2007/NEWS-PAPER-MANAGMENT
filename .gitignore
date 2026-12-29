@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Temporary editor backup
+\#app.py\#
+
+# Database dump (keep private)
+dump.sql
